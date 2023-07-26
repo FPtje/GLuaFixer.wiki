@@ -1,0 +1,23 @@
+# Feature wishlist
+
+This page lists features that would be really nice to have, but are put on hold. Over my repositories, I maintain a zero open issue policy. That means that all issues will be closed in a timely manner. With most kinds of issues this works fine, but with some big feature requests this is impossible. This feature wishlist is meant to keep track of those bigger feature wishes.
+
+## Information per issue
+
+Each feature on here will have the following information:
+
+- Issue link - A link to a (closed) issue that describes the feature in more detail. This is also where the feature can be discussed further.
+- Summary - A short summary to what the feature is
+- Why here - Why the feature is this wishlist, as opposed to an issue that is being picked up at some point.
+
+Below follows the list of features.
+
+---
+
+## A `-- format: disable`/`-- format: enable` set of comments
+
+|          |                                                                                          |
+| :------- | :--------------------------------------------------------------------------------------- |
+| Issue    | <https://github.com/FPtje/GLuaFixer/issues/162>                                          |
+| Summary  | Tell glualint not to format certain parts of the code                                    |
+| Why here | Requires parser to support whitespace, and the AST to remember original code formatting. |
