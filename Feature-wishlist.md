@@ -21,3 +21,11 @@ Below follows the list of features.
 | Issue    | <https://github.com/FPtje/GLuaFixer/issues/162>                                          |
 | Summary  | Tell glualint not to format certain parts of the code                                    |
 | Why here | Requires parser to support whitespace, and the AST to remember original code formatting. |
+
+## Configure when to insert empty newlines in pretty print output
+
+|          |                                                                                          |
+| :------- | :--------------------------------------------------------------------------------------- |
+| Issue    | <https://github.com/FPtje/GLuaFixer/issues/166>                                          |
+| Summary  | Configure when to have glualint insert empty newlines                                    |
+| Why here | It's a somewhat larger feature that requires thought on what good newline insertion is.  |
