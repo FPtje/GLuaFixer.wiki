@@ -29,3 +29,11 @@ Below follows the list of features.
 | Issue    | <https://github.com/FPtje/GLuaFixer/issues/166>                                          |
 | Summary  | Configure when to have glualint insert empty newlines                                    |
 | Why here | It's a somewhat larger feature that requires thought on what good newline insertion is.  |
+
+## Lua-style multiline arguments to functions
+
+|          |                                                                                          |
+| :------- | :--------------------------------------------------------------------------------------- |
+| Issue    | <https://github.com/FPtje/GLuaFixer/issues/172>                                          |
+| Summary  | Pretty print `foo(function()\n\t` instead of `foo(\n\tfunction()\n\t\t`                  |
+| Why here | Putting the whole argument on a newline is the easier implementation. Especially with multiple big arguments this can get complicated to implement |
