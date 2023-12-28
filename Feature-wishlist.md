@@ -14,13 +14,21 @@ Below follows the list of features.
 
 ---
 
-## A `-- format: disable`/`-- format: enable` set of comments
+## Add `-- format: disable`/`-- format: enable` set of comments
 
 |          |                                                                                          |
 | :------- | :--------------------------------------------------------------------------------------- |
 | Issue    | <https://github.com/FPtje/GLuaFixer/issues/162>                                          |
 | Summary  | Tell glualint not to format certain parts of the code                                    |
 | Why here | Requires parser to support whitespace, and the AST to remember original code formatting. |
+
+## Add `-- ignore: <lint name>` set of comments
+
+|          |                                                                                          |
+| :------- | :--------------------------------------------------------------------------------------- |
+| Issue    | <https://github.com/FPtje/GLuaFixer/issues/171>                                          |
+| Summary  | Tell glualint not to throw a specific warning on the next line                           |
+| Why here | Requires remembering comments in the AST. Similar to the formatting comments above.      |
 
 ## Configure when to insert empty newlines in pretty print output
 
