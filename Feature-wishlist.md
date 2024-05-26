@@ -34,7 +34,7 @@ Below follows the list of features.
 
 |          |                                                                                          |
 | :------- | :--------------------------------------------------------------------------------------- |
-| Issue    | <https://github.com/FPtje/GLuaFixer/issues/166>                                          |
+| Issue    | <https://github.com/FPtje/GLuaFixer/issues/166>, <https://github.com/FPtje/GLuaFixer/issues/181>                                         |
 | Summary  | Configure when to have glualint insert empty newlines                                    |
 | Why here | It's a somewhat larger feature that requires thought on what good newline insertion is.  |
 
